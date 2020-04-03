@@ -80,3 +80,4 @@ g1
 ggsave('output/model_ensemble_watertemp.png', g1,  dpi = 300,width = 384,height = 300, units = 'mm')
 
 ```
+![](https://github.com/aemon-j/LakeEnsemblR/blob/master/images/model_ensemble_watertemp-wMyLake.jpg)<!-- -->
