@@ -7,7 +7,7 @@ This package uses international standard format for date and time (ISO 8601), wh
 ## Time Zones
 Currently this is not accounted for so the timezone used in input is the timezone of output data. It is on the list of things to do.
 
-## Formatting Bathymetry data
+## Bathymetry data
 The data needs to be a comma separated values (.csv) file where 0m is the surface and all depths are reported as positive. Area needs to be in meters squared. The column names *must* be `Depth_meter` and `Area_meterSquared`
 
 Example of data:
@@ -23,7 +23,7 @@ Depth_meter,Area_meterSquared
 ...
 ```
 
-## Formatting Temperature Profile data
+## Temperature Profile data
 The data needs to be a comma separated values (.csv) file where the datetime column is in the format `YYYY-mm-dd HH:MM:SS`. Depths are positive and relative to the water surface. Water temperature is in degrees Celsius. The column names *must* be `datetime`, `Depth_meter` and `Water_Temperature_celsius`
 
 Example of data:
@@ -36,7 +36,7 @@ datetime,Depth_meter,Water_Temperature_celsius
 ...
 ```
 
-## Formatting Meteorological data
+## Meteorological data
 The data needs to be a comma separated values (.csv) file where the datetime column is in the format `YYYY-mm-dd HH:MM:SS`. See table 1 for the list of variables, units and column names.
 
 Table 1. Description of meteorological variables used within LakeEnsemblR with units and required column names.
