@@ -7,7 +7,7 @@ This package uses international standard format for date and time (ISO 8601), wh
 ## Time Zones
 Currently this is not accounted for so the timezone used in input is the timezone of output data. It is on the list of things to do.
 
-## Bathymetry data
+## Hypsograph data
 The data needs to be a comma separated values (.csv) file where 0m is the surface and all depths are reported as positive. Area needs to be in meters squared. The column names *must* be `Depth_meter` and `Area_meterSquared`
 
 Example of data:
