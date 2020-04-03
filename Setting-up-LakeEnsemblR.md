@@ -5,8 +5,13 @@ A key part of developing LakeEnsemblR was to develop a standardised format for m
 The data needs to be a comma separated values (.csv) file where 0m is the surface and all depths are reported as positive. Area needs to be in meters squared.
 
 Example
-```{r}
+```{}
 Depth_meter,Area_meterSquared
-test
-test
+0,3931000
+1,3688025
+2,3445050
+3,3336093.492
+4,3225992.455
+5,3133491.11
+6,3029720
 ```
