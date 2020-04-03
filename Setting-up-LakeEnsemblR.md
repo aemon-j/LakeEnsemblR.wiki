@@ -77,4 +77,4 @@ location:
 Then input the filepaths to the bathymetry, meteorlogical and water temperature profile observations file.
 For first time users we would recommend to set up a folder with just these three files plus the LakeEnsemblR yaml configuration file.
 
-Now you should be ready to run LakeEnsemblR on your site. 
+Now you should be ready to [run LakeEnsemblR](https://github.com/aemon-j/LakeEnsemblR/wiki/Running-LakeEnsemblR) on your site. 
