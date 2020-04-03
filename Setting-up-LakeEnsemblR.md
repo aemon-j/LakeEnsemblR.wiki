@@ -39,7 +39,7 @@ datetime,Depth_meter,Water_Temperature_celsius
 ## Formatting Meteorological data
 The data needs to be a comma separated values (.csv) file where the datetime column is in the format `YYYY-mm-dd HH:MM:SS`. See table 1 for the list of variables, units and column names.
 
-Table 1.
+Table 1. Description of meteorological variables used within LakeEnsemblR with units and required column names.
 | Description                      | Units | Column Name                                         | Status                                                                                                                                                            |
 |----------------------------------|-------|-----------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Downwelling longwave radaiation  | W/m2  | Longwave_Radiation_Downwelling_wattPerMeterSquared  | If not provided,it is calculated internally from air temperature, cloud cover and relative humidity/dewpoint temperature                                          |
@@ -58,3 +58,23 @@ Table 1.
 | Sea level pressure               | Pa    | Sea_Level_Barometric_Pressure_pascal                | Not required                                                                                                                                                      |
 | Surface level pressure           | Pa    | Surface_Level_Barometric_Pressure_pascal            | Required                                                                                                                                                          |
 | Vapour pressure                  | mbar  | Vapor_Pressure_milliBar                             | If not provided,it is calculated internally from air temperature and relative humidity/dewpoint temperature                                                       |
+
+## LakeEnsemblR YAML configuration file
+There is an example yaml configuration provided in the example dataset in the package or you can download a copy from GitHub [here](https://github.com/aemon-j/LakeEnsemblR/blob/master/inst/extdata/feeagh/Feeagh_master_config.yaml).
+
+You will need to update each of the required variables in the location block to reflect your own site.
+```{}
+location:
+   name: Feeagh                                 # station name used in output [default=GOTM site]
+   latitude: 53.9                               # latitude [degrees North; min=-90.0; max=90.0; default=0.0]
+   longitude: -9.5                              # longitude [degrees East; min=-360.0; max=360.0; default=0.0]
+   elevation: 15                                # elevation of lake surface above sea level [m]
+   depth: 46.8                                  # maximum water depth [m; min=0.0; default=100.0]
+   hypsograph: LakeEnsemblR_bathymetry_standard.csv                 # hypsograph [default=]
+   init_depth: 46.8                             # initial height of lake surface relative to the bottom [m]
+```
+
+Then input the filepaths to the bathymetry, meteorlogical and water temperature profile observations file.
+For first time users we would recommend to set up a folder with just these three files plus the LakeEnsemblR yaml configuration file.
+
+Now you should be ready to run LakeEnsemblR on your site!
