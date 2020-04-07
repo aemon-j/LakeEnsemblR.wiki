@@ -64,9 +64,10 @@ for(i in 1:5){
   p1 <- gotmtools::plot_vari(ncdf = ens_out,
                              var = vars[i],
                              incl_time = FALSE,
-                             limits = c(0,22),
-                             zlab = '\U00B0C') # degC symbol
+                             limits = c(0,25),
+                             zlab = 'degC')
   p1 <- p1 + scale_y_reverse() + #Reverse y-axis
+    coord_cartesian(ylim = c(45,0))+ # ggplot2 v3.3 is sensitive to order of ylim
     ggtitle(vars[i]) + # Add title using variable name
     xlab('')+ # Remove x-label
     theme_bw(base_size = 18) # Increase font size of plots
