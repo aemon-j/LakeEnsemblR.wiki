@@ -15,7 +15,7 @@ No you do not. We are aware that many users might prefer simple and easy to use 
 ```{}
 output:
    file: ensemble_output                       # path of output file, excluding extension
-   *format:* *text*                                # format [text, netcdf; default=netcdf]
+   format: text                                # format [text, netcdf; default=netcdf]
    depths: 0.5                                 # depths to extract output [m; default=0.5]
    compression: 4                              # Set to an integer between 1 (least) and 9 (most)
    time_unit: hour                             # time unit [second, hour, day, dt=model time step; default=day]
