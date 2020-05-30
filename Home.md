@@ -7,7 +7,7 @@ Welcome to the LakeEnsemblR wiki! <a href="url"><img src="https://github.com/aem
 4. Calibration routines to improve model performance by automatically adjusting selected meteorological scaling factors and model parameters
 5. Aggregate and allow for ensemble averaging to account for different sources of uncertainty between models
 
-<a href="url"><img src="https://github.com/aemon-j/LakeEnsemblR/blob/master/images/LER_overview.png" align="center" height="220" width="320" ></a>
+<a href="url"><img src="https://github.com/aemon-j/LakeEnsemblR/blob/master/images/LER_overview.PNG" align="center" height="220" width="320" ></a>
 
 Here is where we will collate information about the requirements for setting up LakeEnsemblR for your site.
 
