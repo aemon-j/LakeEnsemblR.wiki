@@ -21,5 +21,8 @@ Here is where we will collate information about the requirements for setting up 
 
 ### [How is LakeEnsemblR structure?](https://github.com/aemon-j/LakeEnsemblR/wiki/Package-structure)
 ***
+#### Want to add your model to LakeEnsemblR?
+Do you have a lake model that you have developed and would like it to be incorporated into this package? Please contact us! We want to include as many lake models as possible to bring them all into the ring and allow for the different model parameterizations to be tested in a coherent setup. Email: aemonj.models[at]gmail.com
+
 ![](https://github.com/aemon-j/LakeEnsemblR/blob/master/images/model_ensemble_timeseries_depth.png)<!-- -->
 *Figure 1. Example of LakeEnsemblR output.*
