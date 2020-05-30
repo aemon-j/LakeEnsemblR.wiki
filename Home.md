@@ -11,8 +11,8 @@ Welcome to the LakeEnsemblR wiki! <a href="url"><img src="https://github.com/aem
 
 Here is where we will collate information about the requirements for setting up LakeEnsemblR for your site.
 
-### [Setting up LakeEnsemblR](https://github.com/aemon-j/LakeEnsemblR/wiki/Setting-up-LakeEnsemblR)
+### [Setting up LakeEnsemblR](https://github.com/aemon-j/LakeEnsemblR/wiki/2.-Setting-up-LakeEnsemblR)
 
-### [Running LakeEnsemblR](https://github.com/aemon-j/LakeEnsemblR/wiki/Running-LakeEnsemblR)
+### [Running LakeEnsemblR](https://github.com/aemon-j/LakeEnsemblR/wiki/3.-Running-LakeEnsemblR)
 
 ### [Post-Processing LakeEnsemblR](https://github.com/aemon-j/LakeEnsemblR/wiki/4.-Post-Processing-the-results-from-LakeEnsemblR)
