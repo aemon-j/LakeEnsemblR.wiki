@@ -20,4 +20,6 @@ Here is where we will collate information about the requirements for setting up 
 ### [What is a NetCDF file?](https://github.com/aemon-j/LakeEnsemblR/wiki/What-is-a-NetCDF-file%3F)
 
 ### [How is LakeEnsemblR structure?](https://github.com/aemon-j/LakeEnsemblR/wiki/Package-structure)
-
+***
+![](https://github.com/aemon-j/LakeEnsemblR/blob/master/images/model_ensemble_timeseries_depth.png)<!-- -->
+*Figure 1. Example of timeseries model ensemble data.*
