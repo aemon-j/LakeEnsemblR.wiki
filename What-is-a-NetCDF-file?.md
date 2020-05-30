@@ -1,5 +1,5 @@
 ## What is a netCDF file?
-Network Common Data Form (netCDF) is a file format for storing multidimensional scientific data (variables). From the (Unidata NCAR website)[https://www.unidata.ucar.edu/software/netcdf/] Data in netCDF format is:
+Network Common Data Form (netCDF) is a file format for storing multidimensional scientific data (variables). From the [Unidata NCAR website](https://www.unidata.ucar.edu/software/netcdf/) Data in netCDF format is:
 * Self-Describing. A netCDF file includes information about the data it contains.
 * Portable. A netCDF file can be accessed by computers with different ways of storing integers, characters, and floating-point numbers.
 * Scalable. Small subsets of large datasets in various formats may be accessed efficiently through netCDF interfaces, even from remote servers.
