@@ -1,4 +1,4 @@
-Welcome to the LakeEnsemblR wiki! <a href="url"><img src="images/logo.png" align="right" height="220" width="220" ></a>
+Welcome to the LakeEnsemblR wiki! <a href="url"><img src="https://github.com/aemon-j/LakeEnsemblR/blob/master/images/logo.png" align="right" height="220" width="220" ></a>
 
 `LakeEnsemblR` is a collaborative project across many countries and hydrodynamic model developers and users. Our goal is to develop an R package that:
 1. Facilitates easy setup and configuration of model files
