@@ -10,6 +10,7 @@
 * You can specify any parameter that occurs in the model-specific configuration file of that model (check the model-specific directories). Functions inside LER will try to find the line where this parameter occurs and replace the value by the value you requested.
 * You can either add one keyword, or two, split by "/" (e.g. "turb_params/k_min"). The first keyword is used to look for the section in which the parameter occurs, which can come in handy if the same parameter occurs in multiple sections.
 * It is not yet possible to enter more than two keywords.
+* A warning is thrown if the parameter cannot be found. 
 
 **Can I enter a light-extinction coefficient (Kw) that varies over time?**
 * Yes, you can either add a value (i.e. constant over time) or a file name, in which you can vary Kw over time. Type _LakeEnsemblR::get_template("Light extinction")_ to get the right format.
