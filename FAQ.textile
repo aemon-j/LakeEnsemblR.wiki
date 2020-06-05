@@ -1,3 +1,7 @@
 **Why does FLake not simulate the full depth of the lake?**
 * FLake assumes a rectangular shape of the basin and does not use the hypsograph file. The assumptions of FLake match best when using the mean depth of the lake. This is calculated from the hypsograph file inside _export_location_. So shallower depth of FLake is intended.
 * Should you really wish to simulate the full depth of the lake, you can add "depth_w_lk: ..." to the "FLake" section of the "model_parameters" section in the LER config file, with ... the maximum depth of the lake. 
+
+**Why am I getting the error "Error in get_meteo_time_step(...  :Meteo file has irregular time steps!"?**
+* This error is thrown if the program registers irregular time steps in your meteo file. It would be good to check if this is indeed the case, but it can also be caused by not using the datetime format _yyyy-mm-dd HH:MM:SS_, in which case R reads the date in an incorrect manner.
+* On many computers, Microsoft Excel is used as default when opening .csv files. Some versions of Excel automatically convert _yyyy-mm-dd HH:MM:SS_ to _dd/mm/yyyy HH:MM_, which can cause this error. This can either be fixed **a)** in Excel by right-clicking the datetime cells, going to "Format Cells", and then entering in the "Type" box: yyyy-mm-dd hh:mm:ss (this needs to be done every time opening the file in Excel and will be your local timezone) or **b)** by not using Excel and opening your input files in R or a text editor. 
