@@ -1,0 +1,3 @@
+**Why does FLake not simulate the full depth of the lake?**
+* FLake assumes a rectangular shape of the basin and does not use the hypsograph file. The assumptions of FLake match best when using the mean depth of the lake. This is calculated from the hypsograph file inside _export_location_. So shallower depth of FLake is intended.
+* Should you really wish to simulate the full depth of the lake, you can add "depth_w_lk: ..." to the "FLake" section of the "model_parameters" section in the LER config file, with ... the maximum depth of the lake. 
