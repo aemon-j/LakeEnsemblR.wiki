@@ -1,6 +1,6 @@
 **Why does FLake not simulate the full depth of the lake?**
 * FLake assumes a rectangular shape of the basin and does not use the hypsograph file. The assumptions of FLake match best when using the mean depth of the lake. This is calculated from the hypsograph file inside _export_location_. So shallower depth of FLake is intended.
-* Should you really wish to simulate the full depth of the lake, you can add "depth_w_lk: ..." to the "FLake" section of the "model_parameters" section in the LER config file, with ... the maximum depth of the lake. 
+* Should you really wish to simulate the full depth of the lake, you can add "depth_w_lk:" to the "FLake" section of the "model_parameters" section in the LER config file, with the maximum depth of the lake. 
 
 **Why am I getting the error "Error in get_meteo_time_step(...  :Meteo file has irregular time steps!"?**
 * This error is thrown if the program registers irregular time steps in your meteo file. It would be good to check if this is indeed the case, but it can also be caused by not using the datetime format _yyyy-mm-dd HH:MM:SS_, in which case R reads the date in an incorrect manner.
