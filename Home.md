@@ -15,6 +15,8 @@ Here is where we will collate information about the requirements for setting up 
 
 ### [Running LakeEnsemblR](https://github.com/aemon-j/LakeEnsemblR/wiki/3.-Running-LakeEnsemblR)
 
+### [Calibrating LakeEnsemblR](https://github.com/aemon-j/LakeEnsemblR/wiki/4.-Calibrating-LakeEnsemblR)
+
 ### [Post-Processing LakeEnsemblR output](https://github.com/aemon-j/LakeEnsemblR/wiki/4.-Post-Processing-the-results-from-LakeEnsemblR)
 
 ### [What is a NetCDF file?](https://github.com/aemon-j/LakeEnsemblR/wiki/What-is-a-NetCDF-file%3F)
