@@ -17,3 +17,7 @@ If you experience problems on macOS with error messages like `dyld: Library not 
 -	if you still experience library problems, you can continue installing the missing dependencies using 'brew'” (e.g. `dyld: Library not loaded: /usr/local/opt/fontconfig/lib/libfontconfig.1.dylib` -> `brew install fontconfig`)
 ### Linux
 If you get error messages related to `shared libraries`, `libnetcdf`, or similar, go to the directory where your installed R packages are stored. For GOTMr, FLakeR, and SimstratR you need to delete the `libm.so.6` file and for GLM3r you need to copy the `libnetcdf.so.13` and two `libhdf_5...` files from the GOTMr `inst/extbin/nix/` folder to the GLM3r `inst/extbin/nix/` folder.
+
+
+### Docker
+You can also use docker to run LakeEnsemblr, see [this wiki page](https://github.com/aemon-j/LakeEnsemblR/wiki/Docker).
