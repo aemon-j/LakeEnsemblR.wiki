@@ -16,7 +16,7 @@ If you experience problems on macOS with error messages like `dyld: Library not 
 -	check if everything is working: `gcc -v` and `gfortran --version` which should give you `"Apple clang version 12.0.0 (clang-1200.0.32.2)"` and `"GNU Fortran (Homebrew GCC 10.2.0) 10.2.0"`, respectively
 -	if you still experience library problems, you can continue installing the missing dependencies using 'brew'” (e.g. `dyld: Library not loaded: /usr/local/opt/fontconfig/lib/libfontconfig.1.dylib` -> `brew install fontconfig`)
 ### Linux
-If you get error messages related to `shared libraries`, `libnetcdf`, or similar, go to the directory where your installed R packages are stored. For GOTMr, FLakeR, and SimstratR you need to delete the `libm.so.6` file and for GLM3r you need to copy the `libnetcdf.so.13` and two `libhdf_5...` files from the GOTMr `inst/extbin/nix/` folder to the GLM3r `inst/extbin/nix/` folder.
+If you get error messages related to `shared libraries`, `libnetcdf`, or similar, go to the directory where your installed R packages are stored. For GLM3r, GOTMr, FLakeR, and SimstratR you need to delete the `libm.so.6` file and for GLM3r you need to copy the `libnetcdf.so.13` and two `libhdf_5...` files from the GOTMr `inst/extbin/nix/` folder to the GLM3r `inst/extbin/nix/` folder.
 
 
 ### Docker
