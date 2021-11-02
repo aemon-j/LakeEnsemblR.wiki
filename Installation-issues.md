@@ -3,6 +3,8 @@ To install LakeEnsemblR, first install the packages it relies on, as described a
 
 If you get `error converted from warning` messages while installing the packages, this means that the version of LakeEnsemblR was built with a newer R version than yours. To avoid this issue, either install the latest R version, or run the line `Sys.setenv("R_REMOTES_NO_ERRORS_FROM_WARNINGS" = "true")` before installing the packages. 
 
+If you see `Downloading GitHub repo aemon-j/LakeEnsemblR@main. Error in utils::download.file(... Cannot open URL ...`: there is a migration from the word "master" to "main" for the major branch of a repository, and the R function you use to install the package - e.g. devtools::install_github - might use a different name. Change the `ref` argument in the function to the correct name of the branch you want to install. 
+
 ## Installing LakeEnsemblR on Mac or Linux
 While we have made an effort to provide executables and supporting libraries for Windows, Mac, and Linux operating systems, the different builds of MacOS and Linux can result in unexpected errors when trying to run the models. To mediate these issues, we would first like to point you to the following script, that tests whether all models are working correctly (Note that you only need to install the model packages that you plan to use): https://github.com/aemon-j/LakeEnsemblR/blob/master/inst/extdata/test_model_packages.R 
 
