@@ -26,3 +26,5 @@ for(i in seq_len(num_cores)){
 In this case, the "run_LER_on_core.R" script is in your working directory. 
 
 This will start your run on multiple cores. 
+
+(Inspiration for this set-up came from this [blog post](https://edwinth.github.io/blog/parallel-jobs/).) 
