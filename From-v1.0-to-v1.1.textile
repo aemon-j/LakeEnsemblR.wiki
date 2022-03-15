@@ -43,13 +43,13 @@ A second update is that you can provide "max_members", which is the maximum numb
 <h3>How do the different models handle the water balance?</h3>
 If you use inflows and outflows of different intensity and then look at the "w_level" output of LakeEnsemblR, you will probably notice that each model handles the water balance differently. Here we quickly mention the differences. These differences are inherent to the models, and LakeEnsemblR does not attempt to standardise this. However, if you want to create a similar water level between the models, you could for example change the scaling factors of the inflow or the outflow.
 * FLake: There is no water balance, as only the heat transferred by the inflow is added to the model. w_level output is therefore "NA".
-* GLM: water balance = delta-discharge + precipitation + evaporation + overflow^
-* GOTM^^: water balance = delta-discharge + precipitation + evaporation
-* Simstrat: water balance = delta-discharge + overflow^
+* GLM: water balance = delta-discharge + precipitation + evaporation + overflow&#8727;
+* GOTM&#8727;&#8727;: water balance = delta-discharge + precipitation + evaporation
+* Simstrat: water balance = delta-discharge + overflow&#8727;
 * MyLake: Outflow discharge is assumed to be equal to the inflow discharge, and no other flows are computed. w_level output is therefore "NA".
 
-^With "overflow" we mean that if the water level exceeds the highest level in the hypsograph, the excess water is removed from the model.
-^^In GOTM, there are also other options of computing the water balance, for example by forcing the water level to a prescribed time series. These options are not supported by LakeEnsemblR, but can still be used by accessing the gotm.yaml file.
+&#8727;With "overflow" we mean that if the water level exceeds the highest level in the hypsograph, the excess water is removed from the model.
+&#8727;&#8727;In GOTM, there are also other options of computing the water balance, for example by forcing the water level to a prescribed time series. These options are not supported by LakeEnsemblR, but can still be used by accessing the gotm.yaml file.
 
 <h3>What if I want to keep working with v1.0?</h3>
 Perhaps you have already set up LakeEnsemblR v1.0 in your lake or reservoir, and you don't want this update to affect your simulations. Because LakeEnsemblR and the model-specific packages have been attached to a specific "release" in GitHub, you can still install these old versions. These are the versions that are described in the publication Moore et al. (2021), and you will still be able to use your old workflow. 
