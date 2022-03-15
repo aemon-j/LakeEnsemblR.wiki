@@ -23,6 +23,8 @@ Here is where we will collate information about the requirements for setting up 
 
 ### [How is LakeEnsemblR structure?](https://github.com/aemon-j/LakeEnsemblR/wiki/Package-structure)
 
+### [Going from v1.0 to v1.1](https://github.com/aemon-j/LakeEnsemblR/wiki/From-v1.0-to-v1.1)
+
 ### [Frequently Asked Questions](https://github.com/aemon-j/LakeEnsemblR/wiki/FAQ)
 ***
 #### Want to add your model to LakeEnsemblR?
