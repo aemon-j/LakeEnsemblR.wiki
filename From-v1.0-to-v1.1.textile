@@ -38,16 +38,28 @@ If you want to scale the discharge in your inflows or outflows (for example if y
 <h4>The <em>output</em> section</h4>
 This section has remained largely the same, but with two small updates. The most important one is that "w_level" is a now potential output of the models, to be listed under "variables". Note that for MyLake and FLake, this is set to <code>NA</code>, because these models do not simulate water level, although you can assume water level in these models to be equal to the model parameters <code>In.Z</code> and <code>depth_w_lk</code>, respectively. 
 
-A second update is that you can provide "max_members", which is the maximum number of members that you can add to the netcdf file using the <code>add = TRUE</code> argument in <code>run_ensemble()</code>. If it is not provided, it is assumed to be 25. 
+A second update is that you can provide "max_members", which is the maximum number of members that you can add to the same netcdf file using the <code>add = TRUE</code> argument in <code>run_ensemble()</code>. If it is not provided, it is assumed to be 25. 
 
-<h3>Potential problems in v1.1</h3>
+<h3>How do the different models handle the water balance?</h3>
+If you use inflows and outflows of different intensity and then look at the "w_level" output of LakeEnsemblR, you will probably notice that each model handles the water balance differently. Here we quickly mention the differences. These differences are inherent to the models, and LakeEnsemblR does not attempt to standardise this. However, if you want to create a similar water level between the models, you could for example change the scaling factors of the inflow or the outflow.
+* FLake: There is no water balance, as only the heat transferred by the inflow is added to the model. w_level output is therefore "NA".
+* GLM: water balance = delta-discharge + precipitation + evaporation + overflow^
+* GOTM^^: water balance = delta-discharge + precipitation + evaporation
+* Simstrat: water balance = delta-discharge + overflow^
+* MyLake: Outflow discharge is assumed to be equal to the inflow discharge, and no other flows are computed. w_level output is therefore "NA".
 
+^With "overflow" we mean that if the water level exceeds the highest level in the hypsograph, the excess water is removed from the model.
+^^In GOTM, there are also other options of computing the water balance, for example by forcing the water level to a prescribed time series. These options are not supported by LakeEnsemblR, but can still be used by accessing the gotm.yaml file.
 
 <h3>What if I want to keep working with v1.0?</h3>
-Perhaps you have already set up LakeEnsemblR v1.0 in your lake or reservoir, and you don't want this update to affect your simulations. Because LakeEnsemblR and the model-specific packages have been attached to a specific "release" in GitHub, you can still install these old versions. These will be the versions that are described in the publication Moore et al. (2021), and you will still be able to use your old workflow. 
+Perhaps you have already set up LakeEnsemblR v1.0 in your lake or reservoir, and you don't want this update to affect your simulations. Because LakeEnsemblR and the model-specific packages have been attached to a specific "release" in GitHub, you can still install these old versions. These are the versions that are described in the publication Moore et al. (2021), and you will still be able to use your old workflow. 
 <pre><code>devtools::install_github("aemon-j/LakeEnsemblR@v1.0.0")
 devtools::install_github("aemon-j/FLakeR@LakeEnsemblR_v1.0.0")
-...
-</code></pre>
+devtools::install_github("aemon-j/GLM3r@LakeEnsemblR_v1.0.0")
+devtools::install_github("aemon-j/GOTMr@LakeEnsemblR_v1.0.0")
+devtools::install_github("aemon-j/SimstratR@LakeEnsemblR_v1.0.0")
+devtools::install_github("aemon-j/MyLakeR@LakeEnsemblR_v1.0.0")</code></pre>
 
+To access the LER_examples corresponding to v1.0 of LakeEnsemblR, download "this zip file":https://github.com/aemon-j/LER_examples/releases/tag/v1.0.0.
 
+Alternatively, you can install v1.1 and the new model-specific packages, change your configuration file as described above, set the outflow file to the same file as the inflow file, and "fix_wlvl" to "true". This should result in very similar behaviour compared to v1.0 (although a later version of the Simstrat model will be used). 
