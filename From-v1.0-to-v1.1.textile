@@ -40,6 +40,12 @@ This section has remained largely the same, but with two small updates. The most
 
 A second update is that you can provide "max_members", which is the maximum number of members that you can add to the same netcdf file using the <code>add = TRUE</code> argument in <code>run_ensemble()</code>. If it is not provided, it is assumed to be 25. 
 
+<h3>Changes in the Simstrat configuration file</h3>
+A new version of Simstrat is being used (v3.0.1), which included some changes in the names of parameters. The easiest solution to this problem will be to remove your simstrat.par file and run export_config() again, which will create a new file based on the template in SimstratR. If you want to make the changes manually:
+* p_albedo -> p_sw_ice
+* p_sw -> p_sw_water
+* InflowPlacement -> InflowMode. However, also the options changed: Old 0 = New 1, Old 1 = New 2, New 0 = no inflows or outflows used.  
+
 <h3>How do the different models handle the water balance?</h3>
 If you use inflows and outflows of different intensity and then look at the "w_level" output of LakeEnsemblR, you will probably notice that each model handles the water balance differently. Here we quickly mention the differences. These differences are inherent to the models, and LakeEnsemblR does not attempt to standardise this. However, if you want to create a similar water level between the models, you could for example change the scaling factors of the inflow or the outflow.
 * FLake: There is no water balance, as only the heat transferred by the inflow is added to the model. w_level output is therefore "NA".
