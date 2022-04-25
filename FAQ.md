@@ -31,6 +31,12 @@
 * An example of an error message is: "Error in polyroot(c(a, b, c)) : invalid polynomial coefficient"
 * For some combinations of parameters, MyLake can become unstable and crash. While it is sometimes hard to figure out what makes it unstable, we found that especially the C_shelter parameter is rather sensitive. Automatic calculation of C_shelter could lead to unstable calculations. As an initial guess, you could try to use a value of 0.15, by adding to the MyLake part of the "model_parameters" section in the LER config file "Phys.par/C_shelter: 0.15"
 
+**Simstrat runs well, but occasionally becomes instable and simulates extremely high or low temperatures. What can I do?**
+* If you plot the results of Simstrat, the high maximum and low minimum values can cause an almost unicoloured plot. 
+* The maintainer of the Simstrat code, Fabian Baerenbold, advises to use a small time step for Simstrat, potentially smaller than for other models.
+Usually 5 minutes (300 seconds) is enough, but sometimes an even shorter time step is required. To do this in LakeEnsemblR, you should first run
+<code>export_config()</code> with the normal timestep, then run <code>input_json("Simstrat/simstrat.par", "Simulation", "Timestep s", 300)</code> (this sets the Simstrat time step to 300 s), and only then proceed with <code>run_ensemble()</code> or calibration. 
+
 **My setup was working well, but I get errors after updating to version 1.1 (March 2022). What should I do?**
 * If you want to use the new version, please don't forget to also reinstall the model-specific packages (GLM3r, SimstratR, etc.) and to use a LER config file that corresponds to the new template, e.g. <code>get_template("LakeEnsemblR_config")</code>. More information can be found on "our wiki":https://github.com/aemon-j/LakeEnsemblR/wiki/From-v1.0-to-v1.1.
 * If you would like to keep using the old version, please also have a look at the "wiki page":https://github.com/aemon-j/LakeEnsemblR/wiki/From-v1.0-to-v1.1 for instructions. 
