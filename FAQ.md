@@ -35,7 +35,7 @@
 * If you plot the results of Simstrat, the high maximum and low minimum values can cause an almost unicoloured plot. 
 * The maintainer of the Simstrat code, Fabian Baerenbold, advises to use a small time step for Simstrat, potentially smaller than for other models.
 Usually 5 minutes (300 seconds) is enough, but sometimes an even shorter time step is required. To do this in LakeEnsemblR, you should first run
-<code>export_config()</code> with the normal timestep, then run <code>input_json("Simstrat/simstrat.par", "Simulation", "Timestep s", 300)</code> (this sets the Simstrat time step to 300 s), and only then proceed with <code>run_ensemble()</code> or calibration. 
+<code>export_config()</code> with the normal time step, then run <code>input_json("Simstrat/simstrat.par", "Simulation", "Timestep s", 300)</code> (this sets the Simstrat time step to 300 s), and only then proceed with <code>run_ensemble()</code> or calibration. 
 
 **My setup was working well, but I get errors after updating to version 1.1 (March 2022). What should I do?**
 * If you want to use the new version, please don't forget to also reinstall the model-specific packages (GLM3r, SimstratR, etc.) and to use a LER config file that corresponds to the new template, e.g. <code>get_template("LakeEnsemblR_config")</code>. More information can be found on "our wiki":https://github.com/aemon-j/LakeEnsemblR/wiki/From-v1.0-to-v1.1.
