@@ -18,7 +18,7 @@
 
 **Can my outflow be different from my inflow?**
 * This was not possible in version 1.0 of LER. You could manually change the values of in- and outflow in the model-specific directories, but LER did not assist in this.
-* In version 1.1 of LER, you can now vary inflows and outflows independently from each other. For more information, see "our wiki":https://github.com/aemon-j/LakeEnsemblR/wiki/From-v1.0-to-v1.1.
+* In version 1.1 of LER, you can now vary inflows and outflows independently from each other. For more information, see our wiki:https://github.com/aemon-j/LakeEnsemblR/wiki/From-v1.0-to-v1.1.
 
 **How do I add additional members to my netcdf file?**
 * When you call _run_ensemble_, add the argument _add = TRUE_. This will add the run to the existing netcdf as a new member. 
