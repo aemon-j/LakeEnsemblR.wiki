@@ -23,9 +23,12 @@
 **How do I add additional members to my netcdf file?**
 * When you call _run_ensemble_, add the argument _add = TRUE_. This will add the run to the existing netcdf as a new member. 
 
-**Why do I get the error "Error in master_config &#91;&#91;"config_files"&#93;&#93; : subscript out of bounds"?**
+**Why do I get the error "Error in master_config config_files: subscript out of bounds"?**
 * This is most likely due to an error in the yaml-format of the LER configuration file. You can't use tabs in a yaml file, and the indentation needs to be consistent (in the LER template, three spaces per "level" are used). You can check if this is the case by running configr::read.config(config_file). If this returns "FALSE", something is wrong in the yaml format.
 * If this is the case, search for use of tabs (although you should receive a warning that tabs occur when running export_config), or an inconsistent use of spacing. A relatively easy way to locate the issue is to comment out the whole yaml file (in Notepad++, right-click and click "Block comment"). Then start from the top, uncomment one section at a time, and try to run configr::read.config(config_file). The section where it starts to return "FALSE", is the section where the issue is.
+
+**Why do I get the error "Error in signif(deps, 4) : non-numeric argument to mathematical function"?**
+* This could be caused by using the wrong headers in your initial temperature profile file. Ensure the file is in .csv format and has the headers <code>Depth_meter, Water_Temperature_celsius</code>
 
 **Why is my MyLake run failing?**
 * An example of an error message is: "Error in polyroot(c(a, b, c)) : invalid polynomial coefficient"
