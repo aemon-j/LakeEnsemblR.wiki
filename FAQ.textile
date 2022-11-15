@@ -18,7 +18,7 @@
 
 **Can my outflow be different from my inflow?**
 * This was not possible in version 1.0 of LER. You could manually change the values of in- and outflow in the model-specific directories, but LER did not assist in this.
-* In version 1.1 of LER, you can now vary inflows and outflows independently from each other. For more information, see our wiki:https://github.com/aemon-j/LakeEnsemblR/wiki/From-v1.0-to-v1.1.
+* In version 1.1 of LER, you can now vary inflows and outflows independently from each other. For more information, see "our wiki":https://github.com/aemon-j/LakeEnsemblR/wiki/From-v1.0-to-v1.1.
 
 **How do I add additional members to my netcdf file?**
 * When you call _run_ensemble_, add the argument _add = TRUE_. This will add the run to the existing netcdf as a new member. 
@@ -36,7 +36,7 @@
 
 **Simstrat runs well, but occasionally becomes instable and simulates extremely high or low temperatures. What can I do?**
 * If you plot the results of Simstrat, the high maximum and low minimum values can cause an almost unicoloured plot. 
-* The maintainer of the Simstrat code, Fabian Baerenbold, advises to use a small time step for Simstrat, potentially smaller than for other models.
+* The maintainer of the Simstrat code, Fabian Baerenbold, advises to use a small time step for Simstrat when using in-/outflows, potentially smaller than for other models.
 Usually 5 minutes (300 seconds) is enough, but sometimes an even shorter time step is required. To do this in LakeEnsemblR, you should first run
 <code>export_config()</code> with the normal time step, then run <code>input_json("Simstrat/simstrat.par", "Simulation", "Timestep s", 300)</code> (this sets the Simstrat time step to 300 s), and only then proceed with <code>run_ensemble()</code> or calibration. 
 
